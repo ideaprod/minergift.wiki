@@ -1,0 +1,1 @@
+https://github.com/claude-lecomte/minergate-cli
