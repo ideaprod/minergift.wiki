@@ -1,8 +1,19 @@
 Welcome to the minergift wiki!
 
-# Clients
+## Environnement
+
+- Système d'exploitation
+  - Développement
+    - Debian 9
+  - Cîble
+    - Debian 9
+    - Windows 10
+
+### Clients
 
 - xmrig
-- minergate-cli
+- [minergate-cli](https://github.com/claude-lecomte/minergate-cli)
 
-# Servers
+### Servers
+
+- [node-cryptonote-pool](https://github.com/zone117x/node-cryptonote-pool)
