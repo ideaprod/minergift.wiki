@@ -12,7 +12,7 @@ Welcome to the minergift wiki!
 ### Clients
 
 - xmrig
-- [minergate-cli](https://github.com/claude-lecomte/minergate-cli)
+- [minergate-cli](https://github.com/ideaprod/minergift/wiki/minergate-cli)
 
 ### Servers
 
