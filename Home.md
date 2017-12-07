@@ -5,9 +5,11 @@ Welcome to the minergift wiki!
 - Système d'exploitation
   - Développement
     - Debian 9
-  - Cîble
+  - Cible
     - Debian 9
     - Windows 10
+- IDE
+  - [QtCreator](https://github.com/ideaprod/minergift/wiki/qtcreator)
 
 ### Clients
 
